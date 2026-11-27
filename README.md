@@ -2,25 +2,26 @@
 
 # Persistent Multi-Agent Engineering via Git-Native Knowledge Vaults and Four-Beat Cognitive Loops
 
-**Nguyễn Trần Hữu Đăng** · Systems Engineering & AI Architecture @ Apero · Ho Chi Minh City  
-[`mailto:dang.nguyentranhuu@gmail.com`](mailto:dang.nguyentranhuu@gmail.com) · [`linkedin.com/in/nguyentranhuudang`](https://www.linkedin.com/in/nguyentranhuudang/) · [`github.com/huudangdev`](https://github.com/huudangdev)
+**Nguyễn Trần Hữu Đăng** · Principal AI Systems Architect @ Apero · Ho Chi Minh City  
+[`dang.nguyentranhuu@gmail.com`](mailto:dang.nguyentranhuu@gmail.com) · [`linkedin.com/in/nguyentranhuudang`](https://www.linkedin.com/in/nguyentranhuudang/) · [`github.com/huudangdev`](https://github.com/huudangdev)
 
 ---
 
 ### Abstract
 
-Stateless Large Language Model (LLM) invocations degrade on long-horizon software engineering tasks due to **inter-session context evaporation** and **unverified state mutation**. Existing memory architectures often rely on local desktop daemons (`localhost` MCP servers), introducing a single point of failure when headless coding agents execute inside isolated sandboxes or worktrees.
+Why do most AI coding agents fail on complex, multi-week engineering projects? Because stateless LLM sessions suffer from **context amnesia** — every new prompt starts from zero — while memory tools that rely on a local desktop app (`localhost` MCP servers) break the moment headless agents run inside isolated cloud sandboxes or Git worktrees.
 
-In this work, we present a **vault-first, daemon-free cognitive architecture** deployed across production engineering workflows at **Apero**:
-1. **Five-Layered Heliocentric Runtime ($\mathcal{L}_1 \dots \mathcal{L}_5$)**: Decoupling raw inference and capability boundaries ($\mathcal{L}_1$) from multi-agent swarm orchestration ($\mathcal{L}_2$), four-beat asynchronous memory consolidation ($\mathcal{L}_3$), sandboxed worktree execution ($\mathcal{L}_4$), and Git-native episodic storage ($\mathcal{L}_5$).
-2. **Five Independent Obsidian Git Vaults (`apero-wiki-ahw`)**: Partitioning institutional knowledge into `vaults/forge` (build history, architectural decisions, post-mortems), `vaults/dev` (framework invariants), `vaults/research` (literature & benchmarks), `vaults/work` (AP specifications & contracts), and `vaults/personal` (epistemic notes). Target selection is resolved in $O(1)$ without LLM overhead via a 6-rule deterministic first-match working-directory classifier $\mathcal{R}(\text{cwd}) \to V_{\text{vault}}$ (`wiki route`: explicit `--vault` override $\succ$ `.wiki.json` binding $\succ$ repo-root signature $\succ$ path-prefix match $\succ$ domain remote match $\succ$ `personal` fallback).
-3. **Four-Beat Asynchronous Loop & Capability Split**: Enforcing an OS-level privilege boundary between read-only inference ($\text{llm}() : \mathcal{V} \times \mathcal{Q} \to \text{Context}$, achieving **$t_{\text{recall}} = 188\text{ ms}$** vs. a $500\text{ ms}$ SLA budget) and post-commit state mutation ($\text{llm\_write}() : \text{Diff} \times \text{Trace} \to \Delta \mathcal{V}$), verified by a 5-gate adversarial harness ($62/62$ passing test suites).
+At **Apero**, we solve this by treating AI engineering as a **self-evolving cognitive system** rather than a chat autocomplete. Our architecture rests on three production pillars:
+
+1. **Five-Layer Heliocentric Runtime (`L1 – L5`)**: Instead of organizing our stack by programming languages, we separate raw model inference and read/write privilege boundaries (**L1**) from multi-agent swarm orchestration (**L2**), a four-beat asynchronous memory loop (**L3**), isolated Git worktree sandboxes (**L4**), and persistent Git-native memory (**L5**).
+2. **Five Independent Obsidian Git Vaults (`apero-wiki-ahw`)**: Ten coding agents share one accumulating institutional memory partitioned across five plain-Markdown Git repositories: `vaults/forge` (build history, architectural decisions, post-mortems), `vaults/dev` (framework & architecture patterns), `vaults/research` (literature & benchmarks), `vaults/work` (product specs & contracts), and `vaults/personal` (engineering notes). A deterministic 6-rule working-directory router (`wiki route`) selects the right vault in **O(1)** time without wasting LLM tokens.
+3. **Four-Beat Cognitive Loop & Capability Split**: We enforce a strict security boundary between read-only context recall (`llm()`, retrieving project briefings in **188 ms** against a **500 ms** SLA budget) and post-commit memory mutation (`llm_write()`), governed by a **5-Gate Adversarial Verification Harness** (`62/62` passing test suites).
 
 ---
 
-### §1. Runtime Topology & Architectural Thesis
+### §1. Heliocentric Runtime Topology & Architectural Thesis
 
-Rather than categorizing software systems by surface syntax, we model autonomous software engineering as a **coupled dynamical system**. At the origin sits deterministic human architectural intent; orbiting in concentric Keplerian shells ($\mathcal{L}_1 \dots \mathcal{L}_5$, $T_k \propto a_k^{3/2}$) are five isolated runtime boundaries that govern how multi-agent swarms perceive, mutate, and verify codebases.
+In traditional software engineering, developers sit at the keyboard writing syntax line by line. In our architecture, human architectural intent sits at the center of a five-shell orbital runtime (**L1 – L5**), where specialized agent swarms continuously perceive context, execute inside isolated sandboxes, and commit verified knowledge back into persistent vaults.
 
 <img src="./assets/solar/solar-orbits-light.svg" width="100%" alt="Figure 1.1: Heliocentric Runtime Topology of the Five-Layer Cognitive Architecture" />
 
@@ -30,14 +31,14 @@ Rather than categorizing software systems by surface syntax, we model autonomous
 
 ---
 
-### §2. Stratified Knowledge Graph & Four-Beat Memory Loop (`apero-wiki-ahw`)
+### §2. Stratified Obsidian Knowledge Graph & Four-Beat Loop (`apero-wiki-ahw`)
 
-When $N \ge 10$ heterogeneous coding agents (Claude Code, Gemini Antigravity, Cursor, Codex) operate concurrently across isolated Git worktrees, episodic memory cannot depend on a mutable SQLite lock or a running GUI daemon. We formulate institutional memory as a **directed stratified state-transition graph** $G = (V_{\text{vault}} \cup B_{\text{loop}} \cup S_{\text{sys}}, E)$ with $|V| = 15$ vertices, $|E_{\text{dir}}| = 16$ directed transition edges, and $|E_{\text{hub}}| = 14$ radial routing spokes persisted entirely as plain Markdown files across five independent Git repositories:
+How do **10+ heterogeneous coding agents** (Claude Code, Gemini Antigravity, Cursor, Codex) collaborate on a codebase without overwriting each other's memory or hitting database locks? We structure shared memory as a **Stratified Knowledge Graph** `G = (V_vault, B_loop, S_sys, E)` stored entirely as plain Markdown files inside five independent Git repositories:
 
-- **Beat 1 — Post-Commit Session Ingest ($\text{llm\_write}$)**: Git `post-commit` hooks extract session transcripts, AST diffs, and failure traces, invoking `llm_write()` out-of-band to append structured Markdown episodes into `vaults/forge`.
-- **Beat 2 — Tier-1 Synchronous Recall ($t_{\text{recall}} = 188\text{ ms}$)**: Prior to tool execution, agents invoke `wiki brief` (`llm -p`), reading a pre-compiled context manifest in $188\text{ ms}$ ($62.4\%$ headroom below the $500\text{ ms}$ latency SLA).
-- **Beat 3 — Tier-2 Asynchronous Task Briefing**: A background daemon queries hybrid `BM25 + Vector + Graph` indices to pre-warm task-specific synthesis caches without blocking the primary agent turn.
-- **Beat 4 — Gated Pattern Distillation**: Periodic consolidation promotes recurring operational traces into reusable `.agents` skills only when support exceeds the promotion threshold ($\ge 15$ distinct patterns with $\ge 3$ verified sessions each).
+- **Beat 1 · Post-Commit Session Ingest (`llm_write`)**: Every time an agent commits code, a global Git `post-commit` hook extracts the session transcript, diff, and failure recovery trace, writing a structured episode into `vaults/forge`.
+- **Beat 2 · Tier-1 Synchronous Recall (`188 ms`)**: Before taking action in an unfamiliar repository, any agent runs `wiki brief` (`llm -p`) to load prior architectural decisions and known pitfalls in **188 ms** (**62.4%** faster than our 500 ms SLA budget).
+- **Beat 3 · Tier-2 Asynchronous Task Briefing**: A background daemon indexes all five vaults across **Hybrid RAG (`BM25 + Vector + Graph`)** and pre-warms task-specific briefings for upcoming prompts.
+- **Beat 4 · Gated Pattern Distillation**: Weekly consolidation distills recurring problem-solution pairs into reusable `.agents` skills once a pattern is proven across **≥ 15** observations and **≥ 3** independent sessions.
 
 <img src="./assets/solar/vault-graph-light.svg" width="100%" alt="Figure 2.1: Stratified Graph Topology of Apero Wiki (AHW) Five-Vault Memory and Four-Beat Loop" />
 
@@ -45,9 +46,9 @@ When $N \ge 10$ heterogeneous coding agents (Claude Code, Gemini Antigravity, Cu
 
 ---
 
-### §3. Reference Implementations & Empirical Systems
+### §3. Reference Implementations & Flagship Systems
 
-The formal primitives in §1–§2 are instantiated across four open-source production systems:
+The architectural primitives in **§1** and **§2** power four production systems built and open-sourced from our workflow:
 
 <p align="center">
   <a href="https://github.com/huudangdev/apero-ahw-skills"><img src="./assets/solar/solar-card-0-light.svg" width="49%" alt="System 3.1: apero-wiki-ahw & skills — Five-vault Obsidian Markdown memory and 4-beat async loop" /></a>
@@ -60,18 +61,23 @@ The formal primitives in §1–§2 are instantiated across four open-source prod
 
 ---
 
-### §4. Five-Gate Adversarial Verification & 3D Spatiotemporal Contribution Topology
+### §4. Five-Gate Adversarial Verification & 3D Contribution Metropolis
 
-Every mutation across $\mathcal{L}_1 \dots \mathcal{L}_5$ traverses a **5-Gate Adversarial Verification Pipeline** enforcing Segregation of Duties (SoD — zero self-approval): **Gate 1** (Multi-Agent Contract Synthesis), **Gate 2** (TDD Red Counterexample Proof), **Gate 3** (Worktree Sandbox Implementation & Zero-Lint Gate), **Gate 4** (Adversarial Tri-Audit: Scope, Security, Anti-Cheat), and **Gate 5** (Exact-HEAD End-to-End Verification across $62/62$ test suites).
+Autonomous velocity without verification leads to regressions. Every change produced by our agent swarms must pass a **5-Gate Adversarial Pipeline** enforcing **Segregation of Duties (SoD — no agent may approve its own code)**:
+- **Gate 1 (Contract Swarm)**: Synthesizes domain specifications, state machines, and discriminative counterexamples.
+- **Gate 2 (TDD Red Swarm)**: Two independent test authors write unit and boundary tests that must fail before implementation.
+- **Gate 3 (Sandbox Implementation)**: Coding workers implement minimal solutions inside isolated worktrees with zero type/lint errors.
+- **Gate 4 (Adversarial Tri-Audit)**: Three independent reviewers audit scope containment, OWASP security boundaries, and test integrity.
+- **Gate 5 (Exact-HEAD Verification)**: Full end-to-end test execution (`62/62` suites passing) on the exact commit SHA.
 
-To visualize longitudinal engineering throughput ("**The City Built This Year**"), Figure 4.2 projects the 52-week commit history onto a **3D isometric spatiotemporal lattice** $(w, d, z_{w,d}) \in \{1..52\} \times \{1..7\} \times \mathbb{N}_0$, where prism elevation $z_{w,d}$ encodes daily verified commit density (reaching $\max z_{w,d} = 121$ commits/day across $\sum z_{w,d} = 2,177$ annual contributions).
+To visualize a full year of continuous autonomous and principal engineering throughput (**"The City I Built This Year"**), **Figure 4.2** projects 52 weeks of activity onto a **3D Isometric Contribution Metropolis** (`52 weeks × 7 days`), where each tower's elevation represents daily verified commits — reaching a peak of **121 commits/day** and **2,177 annual contributions** across **159 active build days**.
 
 <img src="./assets/solar/solar-stack-light.svg" width="100%" alt="Table 4.1: Empirical Subsystem Verification & SLA Compliance Across Layers L1-L5" />
 
 <br/>
 
-<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Figure 4.2: 3D Isometric Spatiotemporal Contribution Topology — The City Built This Year (52-Week Volumetric Commit Lattice)" />
+<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Figure 4.2: 3D Isometric Contribution Topology — The City I Built This Year (52-Week Volumetric Commit Lattice)" />
 
 ---
 
-<sub><b>Colophon & Archival Specification</b> · Typeset as a self-contained Daylight Archival Monograph (`Geist` & `Geist Mono`, calibrated Prussian Slate `#1E3A5F`, Deep Teal `#0F766E`, and Terracotta `#9A3412` on `#FAF9F5` archival paper plates with $\ge 6.18:1$ WCAG AA/AAA contrast across both light and dark host themes). Animated SVG schematics implement Keplerian orbital kinematics ($T \propto a^{3/2}$), 3D isometric volumetric extrusion, and cubic-bezier spline propagation with full `prefers-reduced-motion` accessibility compliance.</sub>
+<sub><b>Colophon & Archival Specification</b> · Typeset as a self-contained Daylight Archival Monograph (<code>Geist</code> &amp; <code>Geist Mono</code>, calibrated Prussian Slate <code>#1E3A5F</code>, Deep Teal <code>#0F766E</code>, and Terracotta <code>#9A3412</code> on <code>#FAF9F5</code> archival paper plates with &ge; 6.18:1 WCAG AA/AAA contrast across both light and dark GitHub themes). Animated SVG schematics use Keplerian orbital kinematics, 3D isometric volumetric extrusion, and cubic-bezier spline propagation with full <code>prefers-reduced-motion</code> accessibility support.</sub>
