@@ -1,70 +1,75 @@
-<div align="center">
+###### TECHNICAL MONOGRAPH · AGENT SYSTEMS, EPISODIC MEMORY & VERIFICATION HARNESSES
 
-### ✦ THE SINGULARITY OBSERVATORY · NGUYỄN TRẦN HỮU ĐĂNG ✦
-**Frontier AI Systems Architect @ Apero · Agentic Harnesses · 4-Beat Cognitive Loops · Obsidian RAG Vaults**
+# Persistent Multi-Agent Engineering via Git-Native Knowledge Vaults and Four-Beat Cognitive Loops
 
-</div>
-
----
-
-### Ⅰ. The Heliocentric AI Shift
-> *"For decades, software engineers defined themselves by the syntax they typed. In the era of Frontier AI, languages are mere bytecode. The real architecture is the **Cognitive Harness** — the self-evolving universe of LLM Reasoning, Autonomous Loops, and Memory Vaults orbiting a single human intent."*
-
-<img src="./assets/solar/solar-orbits-light.svg" width="100%" alt="Act I: The Heliocentric AI Universe of Nguyễn Trần Hữu Đăng" />
-
-<br/>
-
-### Ⅱ. The Architect's Manifesto
-> *"We don't use AI as an autocomplete. At **Apero**, we engineer AI as a collaborative organism — where **10+ specialized coding agents** debate, verify across 5 adversarial gates, and ship production systems inside isolated sandboxes."*
-
-<img src="./assets/solar/solar-about-light.svg" width="100%" alt="Act II: The Manifesto of Nguyễn Trần Hữu Đăng — Frontier AI Systems Builder @ Apero" />
-
-<br/>
-
-### Ⅲ. The Obsidian Neural Cortex · Apero Wiki (AHW)
-> *"What happens when ten autonomous LLM agents build software together? Without shared memory, every session starts with amnesia. And a localhost server dies the moment an app closes.*
-> *Our answer is **Apero Wiki (AHW)** — a **Vault-First, Git-Native Obsidian Knowledge Graph**. Five independent Markdown vaults (`[[forge]]`, `[[dev]]`, `[[research]]`, `[[work]]`, `[[personal]]`) are wired into a **4-Beat Cognitive Loop**: post-commit hooks ingest every architectural decision, **Tier-1 Recall** retrieves context in **188ms**, background daemons synthesize task-aware briefings, and Hybrid RAG (`BM25 + Vector + Graph`) turns past failures into permanent collective intelligence."*
-
-<img src="./assets/solar/vault-graph-light.svg" width="100%" alt="Act III: Apero Wiki (AHW) Obsidian RAG & 5-Vault Neural Knowledge Graph" />
-
-<img src="./assets/solar/vault-legend-light.svg" width="100%" alt="5 Obsidian Git Vaults · 4-Beat Cognitive Loop · Tier-1 Recall (188ms) · Hybrid RAG (BM25 + Vector + Graph)" />
-
-<br/>
-
-### Ⅳ. Four Pinnacle Moons Born From The Harness
-> *"Every flagship system below is both a product of our Multi-Agent Swarm and an engine that feeds new capabilities back into the loop:"*
-
-<p align="center">
-  <a href="https://github.com/huudangdev/apero-ahw-skills"><img src="./assets/solar/solar-card-0-light.svg" width="49%" alt="apero-wiki-ahw & skills: Apero HQ Cognitive Brain — 5-Vault LLM Memory, 4-Beat Async Loop (188ms Recall) & Shared Multi-Agent Skills." /></a>
-  <a href="https://github.com/huudangdev/.agents"><img src="./assets/solar/solar-card-1-light.svg" width="49%" alt=".agents // Swarm Harness: Autonomous Multi-Agent Harness orchestrating 130+ AI skills, Adversarial Tri-Audit Gates & Zero-Friction Loops." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/huudangdev/open-design"><img src="./assets/solar/solar-card-2-light.svg" width="49%" alt="open-design: Your coding agent becomes the generative design engine — 20+ LLM CLIs (Claude, Gemini, Codex) to live UI/UX." /></a>
-  <a href="https://github.com/huudangdev/Understand-Anything"><img src="./assets/solar/solar-card-3-light.svg" width="49%" alt="Understand-Anything: Transforms any complex codebase into an interactive Neural Knowledge Graph for deep multi-agent reasoning." /></a>
-</p>
-
-<br/>
-
-### Ⅴ. Planetary Engines & 26-Week Loop Telemetry
-> *"High-velocity autonomous execution requires deterministic guardrails. Every commit below flows through Spec-Driven contracts, TDD Red-Green swarms, and 188ms vault recall."*
-
-<img src="./assets/solar/solar-stack-light.svg" width="100%" alt="Act IV: Planetary AI Engines & Cognitive Computing Spectrum" />
-
-<br/>
-
-<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Autonomous Loop Telemetry: 26 Weeks, 188ms Tier-1 Recall, 130+ Active Swarm Skills, 2,172+ Neural Commits & Cycles" />
+**Nguyễn Trần Hữu Đăng** · Systems Engineering & AI Architecture @ Apero · Ho Chi Minh City  
+[`mailto:dang.nguyentranhuu@gmail.com`](mailto:dang.nguyentranhuu@gmail.com) · [`linkedin.com/in/nguyentranhuudang`](https://www.linkedin.com/in/nguyentranhuudang/) · [`github.com/huudangdev`](https://github.com/huudangdev)
 
 ---
 
-<div align="center">
+### Abstract
 
-<a href="mailto:dang.nguyentranhuu@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/nguyentranhuudang/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/huudangdev"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/huudangdev?tab=followers"><img src="https://img.shields.io/github/followers/huudangdev?style=for-the-badge&logo=github&label=Followers&color=7C3AED" alt="Followers" /></a>
+Stateless Large Language Model (LLM) invocations degrade on long-horizon software engineering tasks due to **inter-session context evaporation** and **unverified state mutation**. Existing memory architectures often rely on local desktop daemons (`localhost` MCP servers), introducing a single point of failure when headless coding agents execute inside isolated sandboxes or worktrees.
+
+In this work, we present a **vault-first, daemon-free cognitive architecture** deployed across production engineering workflows at **Apero**:
+1. **Five-Layered Heliocentric Runtime ($\mathcal{L}_1 \dots \mathcal{L}_5$)**: Decoupling raw inference and capability boundaries ($\mathcal{L}_1$) from multi-agent swarm orchestration ($\mathcal{L}_2$), four-beat asynchronous memory consolidation ($\mathcal{L}_3$), sandboxed worktree execution ($\mathcal{L}_4$), and Git-native episodic storage ($\mathcal{L}_5$).
+2. **Five Independent Obsidian Git Vaults (`apero-wiki-ahw`)**: Partitioning institutional knowledge into `vaults/forge` (build history, architectural decisions, post-mortems), `vaults/dev` (framework invariants), `vaults/research` (literature & benchmarks), `vaults/work` (AP specifications & contracts), and `vaults/personal` (epistemic notes). Target selection is resolved in $O(1)$ without LLM overhead via a 6-rule deterministic first-match working-directory classifier $\mathcal{R}(\text{cwd}) \to V_{\text{vault}}$ (`wiki route`: explicit `--vault` override $\succ$ `.wiki.json` binding $\succ$ repo-root signature $\succ$ path-prefix match $\succ$ domain remote match $\succ$ `personal` fallback).
+3. **Four-Beat Asynchronous Loop & Capability Split**: Enforcing an OS-level privilege boundary between read-only inference ($\text{llm}() : \mathcal{V} \times \mathcal{Q} \to \text{Context}$, achieving **$t_{\text{recall}} = 188\text{ ms}$** vs. a $500\text{ ms}$ SLA budget) and post-commit state mutation ($\text{llm\_write}() : \text{Diff} \times \text{Trace} \to \Delta \mathcal{V}$), verified by a 5-gate adversarial harness ($62/62$ passing test suites).
+
+---
+
+### §1. Runtime Topology & Architectural Thesis
+
+Rather than categorizing software systems by surface syntax, we model autonomous software engineering as a **coupled dynamical system**. At the origin sits deterministic human architectural intent; orbiting in concentric Keplerian shells ($\mathcal{L}_1 \dots \mathcal{L}_5$, $T_k \propto a_k^{3/2}$) are five isolated runtime boundaries that govern how multi-agent swarms perceive, mutate, and verify codebases.
+
+<img src="./assets/solar/solar-orbits-light.svg" width="100%" alt="Figure 1.1: Heliocentric Runtime Topology of the Five-Layer Cognitive Architecture" />
 
 <br/>
 
-<sub>✦ <b>The Singularity Observatory</b> · Crafted with Swiss Editorial Light-Mode Precision · <b>Apero Frontier AI</b> ✦</sub>
+<img src="./assets/solar/solar-about-light.svg" width="100%" alt="Section 1.2: Principal Investigator & Research Thesis" />
 
-</div>
+---
+
+### §2. Stratified Knowledge Graph & Four-Beat Memory Loop (`apero-wiki-ahw`)
+
+When $N \ge 10$ heterogeneous coding agents (Claude Code, Gemini Antigravity, Cursor, Codex) operate concurrently across isolated Git worktrees, episodic memory cannot depend on a mutable SQLite lock or a running GUI daemon. We formulate institutional memory as a **directed stratified state-transition graph** $G = (V_{\text{vault}} \cup B_{\text{loop}} \cup S_{\text{sys}}, E)$ with $|V| = 15$ vertices, $|E_{\text{dir}}| = 16$ directed transition edges, and $|E_{\text{hub}}| = 14$ radial routing spokes persisted entirely as plain Markdown files across five independent Git repositories:
+
+- **Beat 1 — Post-Commit Session Ingest ($\text{llm\_write}$)**: Git `post-commit` hooks extract session transcripts, AST diffs, and failure traces, invoking `llm_write()` out-of-band to append structured Markdown episodes into `vaults/forge`.
+- **Beat 2 — Tier-1 Synchronous Recall ($t_{\text{recall}} = 188\text{ ms}$)**: Prior to tool execution, agents invoke `wiki brief` (`llm -p`), reading a pre-compiled context manifest in $188\text{ ms}$ ($62.4\%$ headroom below the $500\text{ ms}$ latency SLA).
+- **Beat 3 — Tier-2 Asynchronous Task Briefing**: A background daemon queries hybrid `BM25 + Vector + Graph` indices to pre-warm task-specific synthesis caches without blocking the primary agent turn.
+- **Beat 4 — Gated Pattern Distillation**: Periodic consolidation promotes recurring operational traces into reusable `.agents` skills only when support exceeds the promotion threshold ($\ge 15$ distinct patterns with $\ge 3$ verified sessions each).
+
+<img src="./assets/solar/vault-graph-light.svg" width="100%" alt="Figure 2.1: Stratified Graph Topology of Apero Wiki (AHW) Five-Vault Memory and Four-Beat Loop" />
+
+<img src="./assets/solar/vault-legend-light.svg" width="100%" alt="Figure 2.1 Legend: 5 Git Obsidian Vaults, 4-Beat Loop, Hybrid RAG, 5-Gate Verifier" />
+
+---
+
+### §3. Reference Implementations & Empirical Systems
+
+The formal primitives in §1–§2 are instantiated across four open-source production systems:
+
+<p align="center">
+  <a href="https://github.com/huudangdev/apero-ahw-skills"><img src="./assets/solar/solar-card-0-light.svg" width="49%" alt="System 3.1: apero-wiki-ahw & skills — Five-vault Obsidian Markdown memory and 4-beat async loop" /></a>
+  <a href="https://github.com/huudangdev/.agents"><img src="./assets/solar/solar-card-1-light.svg" width="49%" alt="System 3.2: .agents (Swarm Harness) — 130+ composable agent skills and 5-Gate Adversarial Tri-Audit" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/huudangdev/open-design"><img src="./assets/solar/solar-card-2-light.svg" width="49%" alt="System 3.3: open-design — Local-first generative UI engine binding 20+ coding agent CLIs" /></a>
+  <a href="https://github.com/huudangdev/Understand-Anything"><img src="./assets/solar/solar-card-3-light.svg" width="49%" alt="System 3.4: Understand-Anything — Polyglot AST and dependency knowledge graph compiler" /></a>
+</p>
+
+---
+
+### §4. Five-Gate Adversarial Verification & Longitudinal Execution Trace
+
+Every mutation across $\mathcal{L}_1 \dots \mathcal{L}_5$ traverses a **5-Gate Adversarial Verification Pipeline** enforcing Segregation of Duties (SoD — zero self-approval): **Gate 1** (Multi-Agent Contract Synthesis), **Gate 2** (TDD Red Counterexample Proof), **Gate 3** (Worktree Sandbox Implementation & Zero-Lint Gate), **Gate 4** (Adversarial Tri-Audit: Scope, Security, Anti-Cheat), and **Gate 5** (Exact-HEAD End-to-End Verification across $62/62$ test suites).
+
+<img src="./assets/solar/solar-stack-light.svg" width="100%" alt="Table 4.1: Empirical Subsystem Verification & SLA Compliance Across Layers L1-L5" />
+
+<br/>
+
+<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Figure 4.2: Longitudinal Execution Trace (26-Week Commit Density)" />
+
+---
+
+<sub><b>Colophon & Archival Specification</b> · Typeset as a self-contained Daylight Archival Monograph (`Geist` & `Geist Mono`, calibrated Prussian Slate `#1E3A5F`, Deep Teal `#0F766E`, and Terracotta `#9A3412` on `#FAF9F5` archival paper plates with $\ge 6.18:1$ WCAG AA/AAA contrast across both light and dark host themes). Animated SVG schematics implement Keplerian orbital kinematics ($T \propto a^{3/2}$) and cubic-bezier spline propagation with full `prefers-reduced-motion` accessibility compliance.</sub>
