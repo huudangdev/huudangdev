@@ -1,67 +1,33 @@
-![Banner Image](/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-orbits-light.svg" />
+  <img src="./assets/solar/solar-orbits-dark.svg" width="100%" alt="Nguyễn Trần Hữu Đăng's languages as planets: TypeScript 42%, Python 24%, JavaScript 18%, HTML 10%, CSS 6%" />
+</picture>
 
-[![Visitor](https://visitor-badge.laobi.icu/badge?page_id=huudangdev)](https://github.com/huudangdev) [![GitHub followers](https://img.shields.io/github/followers/huudangdev.svg?style=social&label=Follow)](https://github.com/huudangdev?tab=followers)
+<sub>I am the sun; my languages are the planets and my projects their moons.</sub>
 
-- <i>Currently:</i> PM at Blockchain company about Dapp. 
-- <i>Previously:</i> Software Engineer.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-about-light.svg" />
+  <img src="./assets/solar/solar-about-dark.svg" width="100%" alt="About Nguyễn Trần Hữu Đăng: AI-First Product & Software Engineer @ Apero. Building Autonomous Multi-Agent Harnesses, Enterprise ERP Systems & Local-First Design Tools." />
+</picture>
 
-<h2>💻 I'm Currently workng on</h2>
+<a href="https://github.com/huudangdev/open-design"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-card-0-light.svg" /><img src="./assets/solar/solar-card-0-dark.svg" width="49%" alt="open-design: Open-source Claude Design alternative. Local-first desktop app turning coding agents into a design engine." /></picture></a> <a href="https://github.com/huudangdev/.agents"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-card-1-light.svg" /><img src="./assets/solar/solar-card-1-dark.svg" width="49%" alt=".agents: Multi-Agent Swarm Harness, 130+ specialized skills, Knowledge Vaults & Spec-Driven AI engineering workflows." /></picture></a>
+<a href="https://github.com/huudangdev/Understand-Anything"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-card-2-light.svg" /><img src="./assets/solar/solar-card-2-dark.svg" width="49%" alt="Understand-Anything: Turn any codebase into an interactive knowledge graph to explore architecture, dependencies & ask questions." /></picture></a> <a href="https://github.com/huudangdev/nestjs-course-udemy"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-card-3-light.svg" /><img src="./assets/solar/solar-card-3-dark.svg" width="49%" alt="nestjs-course-udemy: Production-grade NestJS & TypeScript backend architecture, clean modular design, authentication & microservices." /></picture></a>
 
-- System Design and Distributed Computing
-- Software Engineering
-- Develop product strategy
-- Analyzing consumer behavior
-- Tracking and reporting
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-stack-light.svg" />
+  <img src="./assets/solar/solar-stack-dark.svg" width="100%" alt="Languages: TypeScript 42%, Python 24%, JavaScript 18%, HTML 10%, CSS 6%" />
+</picture>
 
-<h2>👀 Stats</h2>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/solar/solar-log-light.svg" />
+  <img src="./assets/solar/solar-log-dark.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<div>
-  <p align="center">
-  <b><em>GitHub Stats:</em></b> <br/>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=huudangdev" alt="GitHub Stats" /> <br/><br/>
-  <b><em>Programming activity (Last 7 days):</em></b> <br/>
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=huudangdev" alt="WakaTime" />
-  </p>
+<p align="left">
+  <a href="mailto:dang.nguyentranhuu@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/nguyentranhuudang/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/huudangdev"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/huudangdev?tab=followers"><img src="https://img.shields.io/github/followers/huudangdev?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers" /></a>
+</p>
 
-</div>
-
-### ⚡ Technologies
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Nodejs](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-![Solidity](https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
-![Github action](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=huudangdev&show_icons=true&theme=radical&count_private=true)](https://www.linkedin.com/in/nguyentranhuudang/)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=huudangdev&layout=compact)](https://github.com/huudangdev)
-
-<h2> About me⚡:</h2>
-
-A young Product developing product sales strategies, data-driven, customer-centric and organized. Committed to developing effective strategies for product improvement and launches.
-
-Major interest lie in:
-- Technology/Early stage startups
-- E-commerce- Understand the unique challenges and opportunities that lie in the e-comm space
-- Research UI/UX design, product roadmap strategy
-- Flexible communication and presentation
-- Fast Learning and Good information searcher
- 
-<h2>📫 How to reach me:</h2>
-
-<a href="mailto:dang.nguyentranhuu@gmail.com">![dang.nguyentranhuu@gmail.com](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a> <a href="https://www.linkedin.com/in/nguyentranhuudang/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a>
+<sub>Solar System · planets are languages, moons are flagship projects, comets are recent pushes</sub>
