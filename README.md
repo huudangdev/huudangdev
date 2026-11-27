@@ -60,16 +60,18 @@ The formal primitives in §1–§2 are instantiated across four open-source prod
 
 ---
 
-### §4. Five-Gate Adversarial Verification & Longitudinal Execution Trace
+### §4. Five-Gate Adversarial Verification & 3D Spatiotemporal Contribution Topology
 
 Every mutation across $\mathcal{L}_1 \dots \mathcal{L}_5$ traverses a **5-Gate Adversarial Verification Pipeline** enforcing Segregation of Duties (SoD — zero self-approval): **Gate 1** (Multi-Agent Contract Synthesis), **Gate 2** (TDD Red Counterexample Proof), **Gate 3** (Worktree Sandbox Implementation & Zero-Lint Gate), **Gate 4** (Adversarial Tri-Audit: Scope, Security, Anti-Cheat), and **Gate 5** (Exact-HEAD End-to-End Verification across $62/62$ test suites).
+
+To visualize longitudinal engineering throughput ("**The City Built This Year**"), Figure 4.2 projects the 52-week commit history onto a **3D isometric spatiotemporal lattice** $(w, d, z_{w,d}) \in \{1..52\} \times \{1..7\} \times \mathbb{N}_0$, where prism elevation $z_{w,d}$ encodes daily verified commit density (reaching $\max z_{w,d} = 121$ commits/day across $\sum z_{w,d} = 2,177$ annual contributions).
 
 <img src="./assets/solar/solar-stack-light.svg" width="100%" alt="Table 4.1: Empirical Subsystem Verification & SLA Compliance Across Layers L1-L5" />
 
 <br/>
 
-<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Figure 4.2: Longitudinal Execution Trace (26-Week Commit Density)" />
+<img src="./assets/solar/solar-log-light.svg" width="100%" alt="Figure 4.2: 3D Isometric Spatiotemporal Contribution Topology — The City Built This Year (52-Week Volumetric Commit Lattice)" />
 
 ---
 
-<sub><b>Colophon & Archival Specification</b> · Typeset as a self-contained Daylight Archival Monograph (`Geist` & `Geist Mono`, calibrated Prussian Slate `#1E3A5F`, Deep Teal `#0F766E`, and Terracotta `#9A3412` on `#FAF9F5` archival paper plates with $\ge 6.18:1$ WCAG AA/AAA contrast across both light and dark host themes). Animated SVG schematics implement Keplerian orbital kinematics ($T \propto a^{3/2}$) and cubic-bezier spline propagation with full `prefers-reduced-motion` accessibility compliance.</sub>
+<sub><b>Colophon & Archival Specification</b> · Typeset as a self-contained Daylight Archival Monograph (`Geist` & `Geist Mono`, calibrated Prussian Slate `#1E3A5F`, Deep Teal `#0F766E`, and Terracotta `#9A3412` on `#FAF9F5` archival paper plates with $\ge 6.18:1$ WCAG AA/AAA contrast across both light and dark host themes). Animated SVG schematics implement Keplerian orbital kinematics ($T \propto a^{3/2}$), 3D isometric volumetric extrusion, and cubic-bezier spline propagation with full `prefers-reduced-motion` accessibility compliance.</sub>
